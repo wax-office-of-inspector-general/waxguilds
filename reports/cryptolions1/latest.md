@@ -20,7 +20,7 @@ no issues
 | History (partial) | History (full) | History (testnet) | AA API | Light-API  | IPFS |
 |--------|--------|--------|--------|--------|--------|
 | [x]  | [x] | [x] | [x] | [x] | [x] |  [x] |
-| 1131546 | 14915122 | 13296 in 1 day | 276797 in 3 days | 650012 req |  48439 req in 5 days |
+| 1247463 | 13243866 | 11903 in 1 day | 240726 in 3 days | 698736 req |  44229 req in 5 days |
 
 
 ### <ins>Contributions</ins>
@@ -35,38 +35,40 @@ no issues
 **update**:
 During this report period:
 — We've maintained existing frontend and backend of version 1.x (https://wax.kolobok.io/koloboks)  and 2.x (K2, https://play.kolobok.io/ )
-— Made fix in the code
-- We had several communications with users in our communication channels, supporting them, answering questions, promoting WAX etc..
+— Resolved one problem for our user.
+- Continue running our separate communication channels for this game.
+- Made one bugfix in the game.
 
 **Metrics**
-Period: July 21, 2025 — Aug 19, 2025 
+Period: Aug 20, 2025 — Sep 18, 2025 
 Stats:
 Stats from Google Analytics:
-385 users, 311 new users, 3m 55s average engagement time:
-https://i.gyazo.com/439eccdcbf53ec0da8212484ae3b4a4c.png
-https://i.gyazo.com/629824ec27937eaccfa08d93a07a2450.png
-https://i.gyazo.com/6725b28d3c5440fbb3c67f306492e4df.png
-https://i.gyazo.com/81d3d83d1ec16732d58a79c98b8bc5e8.png
-https://i.gyazo.com/9df5d6f72ade10711388b148a0b96452.png
-https://i.gyazo.com/9faf2bdf4f6a13f3837e50a7f233f44e.png
-https://i.gyazo.com/f085fc57f8553d27662c780504a4129a.png
-https://i.gyazo.com/85ccb2dace76c2b9315fe53636c6f383.png
+341 users, 271 new users, 2m 26s average engagement time:
+https://i.gyazo.com/7118632120af5644e06e255c3b8d8819.png
+https://i.gyazo.com/018b0cb586b370c6aafefeba69229d3e.png
+https://i.gyazo.com/55232d66b9f3495dbba7159f5ebd57e2.png
+https://i.gyazo.com/49008e83214f4b316aba7f60bd94f47d.png
+https://i.gyazo.com/4e78d59d197b8b152c2895fa31508ea0.png
+https://i.gyazo.com/200622fb472a5ff6c51097b1237aa9c6.png
+https://i.gyazo.com/42be91a7d7066e27323be3cea132602b.png
+https://i.gyazo.com/2e9964a84380882d6c3184c68537f934.png
 
 Stats from Matomo:
-1075 visits , 1979 pageviews, 1571 unique pageviews: https://i.gyazo.com/c8dafe628c1418fbb0b2856d89df4e10.png
+937 visits , 1730 pageviews, 1363 unique pageviews: 
+https://i.gyazo.com/30dbb1ea36c35e2d38d7555a8a295ab5.png
 Locations:
-https://i.gyazo.com/a90e2862fe265b55ab936019d4957126.png 
+https://i.gyazo.com/9469be7d6d0ef1bef7dfb95b6e61c97e.png
 
 Stats from DappRadar:
 https://dappradar.com/dapp/kolobok-adventures-k2 
-— 24h: ~10 UAW
-— 7d: ~19 UAW
-https://i.gyazo.com/ef14c7b9c6ff93909bfd9b7a6513288a.png 
-— 30d: ~35 UAW
-https://i.gyazo.com/1e9ee97f4430e95761eba313959dee9d.png 
+— 24h: ~3 UAW
+— 7d: ~9 UAW
+https://i.gyazo.com/d3c44d4d1d0dcbe7c16744d61a315c50.png
+— 30d: ~32 UAW
+https://i.gyazo.com/f4059675840d39305879b36739834691.png
 
-— Kolobok Adventures ranked: 38th in "WAX - Games" according to Unique Active Wallets (UAW) for last 30 days ( https://i.gyazo.com/e42187a4acde18dd0d0cbdefd14a4aa6.png  ) and 20th in "WAX - Collectibles"
-( https://i.gyazo.com/b77151cd7d216ae9b2e2974dacb39353.png ) 
+— Kolobok Adventures ranked: 37th in "WAX - Games" according to Unique Active Wallets (UAW) for last 30 days ( https://i.gyazo.com/5786aedd8e8755438a4d06526feed984.png ) and 18th in "WAX - Collectibles"
+( https://i.gyazo.com/70f4ceb0734fdd3bdca6812bc839b44e.png ) 
 
 
 
@@ -79,25 +81,25 @@ https://i.gyazo.com/1e9ee97f4430e95761eba313959dee9d.png
 **update**: 
 During this report period:
 — We've maintained existing frontend and backend
-- We gathered feedback from users.
-- We've fixed several issues.
-- We investigated HotJar video of users interactions with our UI and found improvements
+- We start work on one interesting UI/UX improvement
+- We investigated HotJar video of users interactions with our UI
+- We made brainstorming session for the future perspectives of the product and made a SWOP analysis
 
 **Metrics**
-Period: July 21, 2025 — Aug 19, 2025 
+Period: Aug 20, 2025 — Sep 18, 2025 
 Stats:
 Stats from Google Analytics:
-104 users, 100 new users
+141 users, 127 new users
 https://i.gyazo.com/2344f4ae59b1b1abb07e8e227e75ec2f.png
-https://i.gyazo.com/033b000e4dee916e6e88286266c7dfbb.png
-https://i.gyazo.com/865a8e75da478fa98eb67edbb4f801b3.png
-https://i.gyazo.com/ba266e43476753e308eaf4bad56b9d2d.png
-https://i.gyazo.com/956d9d342c32b68ca08aa900d7f12479.png
-https://i.gyazo.com/64e72a6debe7c44f6071c92289ade51b.png
+https://i.gyazo.com/120342aff8f26ee7570daede4a37eebe.png
+https://i.gyazo.com/8deedc408121af82d43332d26b09d4aa.png
+https://i.gyazo.com/4242f892eaebdc2f2aba7ee31a30f37f.png
+https://i.gyazo.com/596edac6f9cbabd63fc842b920432db1.png
+https://i.gyazo.com/626a6760ffcdf3663ef3ce2e8fc7c511.png
 
 Stats from Matomo:
-https://i.gyazo.com/3cebbdf8293eab25a3b5b1c790743e06.png
-https://i.gyazo.com/5a922c1edda34d343c705ac44e7d00a1.png
+https://i.gyazo.com/3ce1288f53dd9a562a8274ee97345d98.png
+https://i.gyazo.com/848acbe3401a5d570be3472677f39f8b.png
 
 
 
@@ -110,21 +112,21 @@ https://i.gyazo.com/5a922c1edda34d343c705ac44e7d00a1.png
 
 **update**: 
 During this report period:
-We made recalculation of the infra cost for the project, because it is spread through many servers, preparing for cost-optimisation.
+Made a cost optimisation moving to other server, a cheaper one, to be able to longer support our product for the users. This was a work for our DevOps team.
 Continue maintenance, service and support for the project and infrastructure. 
 We keep our chats and other social channels, communicate with users. 
 
 **metrics**
-Period: July 21, 2025 — Aug 19, 2025 
+Period: Aug 20, 2025 — Sep 18, 2025 
 Stats:
 Stats from Matomo:
-620 visits, 1683 pageviews, 1624 unique pageviews 
-https://i.gyazo.com/c438f670b6f4cccc5b7688c009534b6a.png 
-https://i.gyazo.com/259a5b10d9ba7f1d1f72e1107539af90.png 
+524 visits, 1596 pageviews, 1537 unique pageviews 
+https://i.gyazo.com/28ceb0d2f1c8e2a00c27d3675f95fc00.png 
+https://i.gyazo.com/2b08eefff7fe0f510dc6acdd98dc9c85.png
 
-Unique active wallets (last 30 days):  6     https://dappradar.com/dapp/simplemarket?range-ds=30d
+Unique active wallets (last 30 days):  5     https://dappradar.com/dapp/simplemarket?range-ds=30d
 
-Contribution to the WAX Defi Fund: (approx) 50 TX  (from simplemarket account) https://wax.bloks.io/account/netfeeac.wax
+Contribution to the WAX Defi Fund: (approx) 30 TX  (from simplemarket account) https://wax.bloks.io/account/netfeeac.wax
 
 
 
@@ -136,7 +138,8 @@ Contribution to the WAX Defi Fund: (approx) 50 TX  (from simplemarket account) h
 
 **update** 
 During this report period:
-Keep supporting and maintaining the project, infra, docs, community, chats etc.
+- Keep supporting and maintaining the project, infra, docs, community, chats etc.
+- We made a session to think about opportunities for this NFT standard in regards to AtomicMarket news.
 
 
 
@@ -150,19 +153,20 @@ A multi-sig tool for users to create msig TX's without any technical knowledge.
 **update**  
 During the last report period:
 — We've maintained existing frontend and backend 
-— We deployed the resolving the issues with the creation MSIG for 
-“treasury.oig:addbalance” https://msig.app/wax/kaefer.oig/notionbill2 (array handling and validation) and informed Kaefer OIG
-— We moved “Save as JSON” button to the more visible place and polished a bit UI of the creation MSIG Wizard to improve adaptive layout
+— We made few fixes for the product
+- Communicaterd with one user gathering the feedback
+- Analyse of HotJar video recordings of users-actions insode our app do improve UX
 
 **Metrics**
-Period: July 21, 2025 — Aug 19, 2025 
+Period: Aug 20, 2025 — Sep 18, 2025 
 Stats:
 Stats from Matomo:
-Out of 142 total visits, there were 7 visits, 46 pageviews and 25 unique pageviews of the WAX pages (/wax and /waxTest).
+Out of 158 total visits, there were 10 visits, 25 pageviews and 16 unique pageviews of the WAX pages (/wax and /waxTest).
 (Note: Not all visits may be visible in Matomo)
-https://i.gyazo.com/31fca112814c69c430efe6f2a958b648.png 
-https://i.gyazo.com/891176dfa6d1039049a03603bd91036e.png
-https://i.gyazo.com/0e01ae1129c30d0566c83c9b26145c13.png 
+https://i.gyazo.com/11429ccab95621bf2c7af698ddbf98d9.png
+https://i.gyazo.com/cd1470dadae88153a1cea288dd5cc04b.png 
+https://i.gyazo.com/c4d00fcb4685f603ae0a48c681768dda.png 
+https://i.gyazo.com/008b707bfe9a5f9c727720c402b670ab.png
 
 
 
@@ -176,11 +180,11 @@ During this report period:
 — We've maintained existing frontend and backend 
 
 Metrics
-Period: July 21, 2025 — Aug 19, 2025 
+Period: Aug 20, 2025 — Sep 18, 2025 
 Stats:
 Stats from Matomo:
-18 visits:
-https://i.gyazo.com/52f33675804838ad9f7cb208dfe78a17.png 
+26 visits:
+https://i.gyazo.com/6b82f42952595ad9b315ff8e3741c6fc.png
 
 
 
@@ -191,12 +195,11 @@ https://i.gyazo.com/52f33675804838ad9f7cb208dfe78a17.png
 
 **update**
 During this report period:
-We made 5 releases (updates) of project.
-We already have 2 active users and 10+ registrations.
-We added about 10 new features. 
-We added test infra and test domains to be able to test updates better.
-We added few new APIs there.
-We reached to 150 potential users in Linkedin, we got feedback and interest from 15 of them.
+We made 3 releases (updates) of project.
+We keep our 2 active users active, and gather feedback from them frequently.
+We added about 3 new features, including improved docs, which was requested by our users. 
+We are adding few new APIs there.
+We reached to 100 potential users in Linkedin, we got feedback and interest from 10 of them.
 
 Note: This project can be also potentially used to facilitate future Hyperion and other API providers for WAX (e.g. if we have 10 providers, this servide can do loadbalancing and statistics and potentially auto-payments for providers based on stat.)
 ---
