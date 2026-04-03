@@ -12,16 +12,18 @@
 | Guild Jurisdiction | Netherlands |
 
 ### <ins>Noteworthy</ins>
-All listed services being hosted and maintained as usual, updated usage statistics.
+All listed services are being hosted and maintained as usual, with updated usage statistics.
+
+**Missed Production Rounds — Hetzner Outage**: During the reporting period, EOS Amsterdam missed production rounds due to an unplanned outage at Hetzner, our primary infrastructure provider. This was beyond our control. We have since restored full node operation and are monitoring production closely. Steps are being taken to improve redundancy to prevent recurrence.
 
 ### <ins>API Services</ins>
 
-| History (partial) | History (full) | History (testnet) | AA API | Light-API  | IPFS |
+| History (partial) | History (testnet) | AA API | Light-API  | IPFS |
 |--------|--------|--------|--------|--------|--------|
 | [] | [X] | [x] | [x] | [x] | [] |  [] |
-| - | 8.5k req/hour | 81 req/hour | 24.9k req/hour | 60.8k req/hour | - |
+| - | ??k req/hour | ?? req/hour | ??k req/hour | ??k req/hour | - |
 
-Others APIs: WAX RPC (272k req/hour), WAX Testnet RPC (15k req/hour)
+Others APIs: WAX RPC (??k req/hour), WAX Testnet RPC (??k req/hour)
 
 
 ### <ins>Contributions</ins>
@@ -95,22 +97,24 @@ None in the reporting period
 
 ---
 
-### Antelope/WAX-leap
+### Antelope/WAX-Spring
 
-**URLs**: [https://github.com/eos-amsterdam-rnd/wax-leap/releases](https://github.com/eos-amsterdam-rnd/wax-leap/releases)
+**URLs**: https://github.com/eos-amsterdam-rnd/wax-spring-ce
 
-**Description**: Continuous support of WAX Leap.
+**Description**: Continuous support of WAX Spring.
 
 **Update**: 
-None in the reporting period.
-
+As Spring software has changed its license to MIT, here's the first Spring Community Release 1.3.0:
+https://github.com/eos-amsterdam-rnd/antelope_spring_ce
+Also, the first WAX Spring Community Release 1.3.0wax01:
+https://github.com/eos-amsterdam-rnd/wax-spring-ce
 ---
 
 ### bInfra.one
 
 **URLs**: [https://binfra.one/](https://binfra.one/)
 
-**Description**: bInfra.one is an infrastucture service for dApps to offer them stronger and more reliable infrastructure.
+**Description**: bInfra.one is an infrastructure service for dApps to offer them stronger and more reliable infrastructure.
 
 **Update**: 
 None in the reporting period.
@@ -124,7 +128,7 @@ None in the reporting period.
 **Description**: Assisting the technical community in Telegram chats: WAX Developers, Antelope Developers, WAX Infra discussion
 
 **Update**: 
-Continuous community support.
+Upgrade to Spring
 
 ---
 
@@ -146,25 +150,24 @@ None in the reporting period.
 **Description**: We are providing a bridge to Dacoco for their token between WAX and the Binance chain, as well as between WAX and Ethereum.
 
 **Update**: 
-None in the reporting period.
+A new 3-year contract with Dacoco is in the works.
 
 ---
 
+### WAX CDT
 
-### <ins>Backups </ins>
-URL: [Snapshots](https://snapshots.eosamsterdam.net/public/wax/)
+**URLs**: https://github.com/eos-amsterdam-rnd/wax-cdt
 
-| Snapshot | Blocks Log | State History | Elastic Search | AA API |
-|--------|--------|--------|--------|--------|
-| [x] | [x] | [x] | [ ] | [X] |
+**Description**:  It imports the RSA validation intrinsic into the Antelope CDT
 
-Blocks and state history from 2021-09-26
-Atomic assets from 2022-02-16
-Also, Chronicle data snapshots (latest from 2023-12-06)
+**Update**: 
+Release 4.1.1wax01 of CDT is now available
 
 
 ### <ins>Feedback to OIG</ins>
 
-Yannick left EOS Amsterdam after 6,5 years of excellent service. CEO Rhett Oudkerk Pool will take over the reporting
+Yannick left EOS Amsterdam after 6,5 years of excellent service. CEO Rhett Oudkerk Pool will take over the reporting.
+
+Regarding the missed production rounds flagged in the February evaluation: these were caused by an unplanned outage at Hetzner, our primary infrastructure provider. The outage was outside our control. Our nodes are now fully operational and we are actively working on improving redundancy across providers to ensure this does not happen again. We remain committed to maintaining our position as a reliable WAX Guild.
 
 ----
